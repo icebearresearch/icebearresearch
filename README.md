@@ -2,18 +2,6 @@
 
 <img src="./assets/milky-way-aquarius.gif" alt="A flight from the Milky Way to Aquarius. A comet leaves a long dust trail that reveals a faint icebear signature before returning to our galaxy." width="840" />
 
-# ❄️ Hey, I'm IceBear
-
-**AI Research · AI Agent · Computer Vision**
-
- Head Research @ **BrotherHoodLAB**
-
-<br />
-
-<a href="https://x.com/judyluvCS">
-  <img src="https://img.shields.io/badge/@judyluvCS-0D1117?style=for-the-badge&logo=x&logoColor=91D5FF" alt="judyluvCS on X" />
-</a>
-
 <br />
 <br />
 
@@ -22,17 +10,6 @@
 </a>
 
 </div>
-
-<details>
-<summary>About this sky</summary>
-
-[View the still image](./assets/milky-way-aquarius.png).
-
-An original particle animation inspired by our galaxy and Aquarius. The flight, comet, and background stars are artistic. **Minor planet (290104) 2005 QR114** is a personal dedication to a real [main-belt asteroid](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=290104).
-
-Constellation pattern adapted from the [IAU OAE Aquarius chart](https://www.astro4edu.org/resources/diagram/qo31xv8AO72/), adapted by IAU OAE from IAU/Sky & Telescope, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include approximate star positions, simplified linework, new colors, particle rendering, and animation.
-
-</details>
 
 ---
 
