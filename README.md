@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/milky-way-aquarius.gif" alt="A flight from the Milky Way to Aquarius. A comet leaves a long dust trail that reveals a faint icebear signature before returning to our galaxy." width="840" />
+
 # ❄️ Hey, I'm IceBear
 
 **AI Research · AI Agent · Computer Vision**
@@ -15,50 +17,22 @@
 <br />
 <br />
 
-<table>
-  <tr>
-    <td align="center" width="460">
-      <br />
-      <sub>🎧 MY FAVORITE SONG</sub>
-      <h3>No Reason · 没有理由</h3>
-      <p>Ryan.B &amp; effie</p>
-      <a href="https://open.spotify.com/track/7uwJwSKpmzZH7p7imm4f1P">
-        <img src="https://img.shields.io/badge/▶_Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen to No Reason on Spotify" />
-      </a>
-      <br />
-      <br />
-    </td>
-  </tr>
-</table>
+<a href="https://open.spotify.com/track/7uwJwSKpmzZH7p7imm4f1P" title="Listen to No Reason by Ryan.B and effie on Spotify">
+  <img src="./assets/no-reason-player.svg" alt="Pixel stereo — No Reason by Ryan.B and effie, 3:35. Click to open Spotify." width="640" />
+</a>
 
 </div>
 
-## 👋 A little about me
+<details>
+<summary>About this sky</summary>
 
-```yaml
-name: IceBear / aibe / Judy
-based_in: Vietnam
-current_role: "Head Research @ BrotherHoodLAB"
-interests:
-  - AI Agents & LLMs
-  - Computer Vision & Deep Learning
-  - Open Source
-  - Emerging technologies
-currently_exploring: "Building useful AI-powered projects"
-fun_fact: "There's a very important introduction video below."
-```
+[View the still image](./assets/milky-way-aquarius.png).
 
-## 🧠 What keeps me curious
+An original particle animation inspired by our galaxy and Aquarius. The flight, comet, and background stars are artistic. **Minor planet (290104) 2005 QR114** is a personal dedication to a real [main-belt asteroid](https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=290104).
 
-- 🤖 **AI Agents & LLMs** — experimenting with tools, autonomous workflows, and RAG.
-- 👁️ **Computer Vision** — detection, segmentation, and image understanding.
-- 🛠️ **Building things** — turning random ideas into real projects.
+Constellation pattern adapted from the [IAU OAE Aquarius chart](https://www.astro4edu.org/resources/diagram/qo31xv8AO72/), adapted by IAU OAE from IAU/Sky & Telescope, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include approximate star positions, simplified linework, new colors, particle rendering, and animation.
 
-## 🌱 Currently exploring
-
-Learning **AI Agent frameworks, LLM applications, and computer vision**.
-
-Open to **collaborations, research discussions, and interesting ideas**.
+</details>
 
 ---
 
