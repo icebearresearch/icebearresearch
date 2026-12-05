@@ -1,9 +1,7 @@
 
 <div align="center">
 
-### A very important introduction
 
-<sub>Initializing developer profile... please don't close this tab.</sub>
 
 <br />
 <br />
