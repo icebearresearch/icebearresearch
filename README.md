@@ -10,7 +10,7 @@
   <img src="https://media1.tenor.com/m/SSY2V0RrU3IAAAAd/rick-roll-rick-rolled.gif" alt="Rick Astley dancing — you've been rickrolled!" width="440" />
 </a>
 
-*Congratulations. You've been rickrolled. 🎵*
+*Congratulations. You've been rickrolled . 🎵*
 
 <sub>GIF plays without sound. Click it to watch the full video.</sub>
 
