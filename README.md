@@ -17,6 +17,5 @@
 <br />
 <br />
 
-**Thanks for stopping by. Stay curious.**
 
 </div>
